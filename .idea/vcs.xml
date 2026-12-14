@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/app-a" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/app-b" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/classroom-session-06/in-class/starter/device-api" vcs="Git" />
+  </component>
+</project>
